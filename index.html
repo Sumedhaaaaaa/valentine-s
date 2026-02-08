@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- BACKGROUND MUSIC -->
+  <audio id="bgMusic" src="assets/images/amtrak.mp3" loop></audio>
+
+  <!-- LANDING -->
+  <section id="landing" class="section active">
+    <h1>HI BABYYYY 💖</h1>
+    <p>I made something just for you</p>
+    <button id="startBtn">Start 💌</button>
+    <!-- <p class="music-hint">Tap anywhere 🎶</p> -->
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="section">
+    <h2>Us 🫶</h2>
+    <img src="assets/images/us.jpg" alt="Us together">
+    <p>SEEEEE how good we look together 😌</p>
+    <p>(this picture is for brain-washing purpose only)</p>
+    <button class="nextBtn">Next ➜</button>
+  </section>
+
+  <!-- LIFE COMPARISON -->
+  <section id="compare" class="section">
+    <h2>Your Life 🙈</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>WITH ME 💕</h3>
+
+        <div class="video-wrap">
+          <video id="withMeVideo" src="assets/images/with-me.mp4" playsinline></video>
+          <div id="tapHint">Tap me 😏</div>
+        </div>
+      </div>
+
+      <div class="card empty">
+        <h3>WITHOUT ME...</h3>
+        <p>Why are you even looking here??????</p>
+      </div>
+    </div>
+
+    <button class="nextBtn">Next ➜</button>
+  </section>
+
+  <!-- READING TEST INTRO -->
+  <section id="readingIntro" class="section">
+    <h2>Final Step 📖</h2>
+    <p>To proceed, you must clear this very serious reading test.</p>
+    <button id="startReading">Start Test ➜</button>
+  </section>
+
+  <!-- READING TEST -->
+  <section id="readingTest" class="section">
+    <h2>Read Carefully 😌</h2>
+
+    <div class="reading-box" id="readingBox">
+      <p>
+Carefully Read this, test starts in 
+<br><br>
+3<br><br>
+2<br><br>
+1
+<br><br>
+Hi, Sumedha Ghildiyal this side.
+<br><br>
+I have been willingly alone, or we can say “by myself ” for a very long time. I didn’t feel the need to include anybody in my life, to share my life with someone. I enjoyed that time with myself alone, and I thought this was it<br><br>
+But that never meant, not even once that I thought I would never fall in love with someone. I never stopped living in my fairytale. I never stopped thinking about how my future would look. I had all the imaginations in my mind<br><br>
+
+The only void was that one person.
+That one person who would just come and fit into my life. 
+That one person who would become a whole part of me.
+That one person I’ve been planning to watch Friends with, sitting on a couch, my whole life.
+
+And SOMEHOW..SOMEHOW , I manifested everything sooooo hard that I crossed paths with the most perfect human I could have ever imagined to exist, Snehil Pant.<br><br>
+
+Snehil Pant filled the voids that existed in my life that I never even knew about. 
+Snehil Pant healed things I didn’t know were not healed completely yet.
+Snehil Pant made me feel seen.
+Snehil Pant became the last piece of my puzzle that completed my life. 
+Snehil Pant made me laugh. He made me happy. 
+I was happy being by myself, but now that I have Snehil Pant in my life, I’ve realized I wasn’t complete. I wasn’t enough to make myself the happiest. 
+<br><br>
+Snehil Pant has a very lame laugh, but not even for once has my heart not felt overwhelmed hearing that laugh. 
+He has beautiful..soft yet strong hands.
+He has beautiful eyes, the brightest thing I’ve ever seen.
+Nothing can compare to the feeling that I felt when I saw him at the airport waiting for me.
+Nothing can even come closer to the feeling I felt when I hugged him for the first time.
+<br><br>
+He is just too precious to me, and I know I would never not fall for him every time I see his face.
+I just want you to know that since the day you’ve come into my life, you’ve made everything just better.
+And I know I did not give this relationship a good start, but I promise to make you feel just how you make me feel.
+I just want you to know that I am there for you, no matter what.
+And I will ALWAYS, ALWAYS, ALWAYS be grateful to have you.
+
+<br><br>
+
+Sooooooo… there’s one more childish thing that you obviously didn’t expect I would ask 
+but yeah, who is Sumedha without weird surprises?
+
+And you’re the one who signed up for this…
+so you better tolerate it 😌
+      </p>
+    </div>
+
+    <button id="finishReading">I Read Everything ➜</button>
+  </section>
+
+  <!-- VALENTINE QUESTION -->
+  <section id="question" class="section">
+    <h2>Will you be my Valentine? 💘</h2>
+    <div class="buttons">
+      <button id="yesBtn">Yes 💖</button>
+      <button id="noBtn">No🖕🏻</button>
+    </div>
+  </section>
+
+  <!-- FAKE LOADING -->
+  <section id="loading" class="section">
+    <pre id="log"></pre>
+  </section>
+
+  <!-- CELEBRATION -->
+  <section id="celebration" class="section">
+    <div id="hearts-container"></div>
+    <h1>WE’RE MARRIED 💍❤️</h1>
+    <p>You are my Forever Valentine😌</p>
+    <button id="reasonBtn">Click for a reason 💕</button>
+    <p id="reasonText"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
